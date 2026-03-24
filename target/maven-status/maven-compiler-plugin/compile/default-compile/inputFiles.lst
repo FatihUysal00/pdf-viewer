@@ -2,6 +2,7 @@ C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\controller\GlobalExceptio
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\controller\PdfController.java
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\model\PdfRequest.java
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\filter\CorsFilter.java
+C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\scheduler\PdfCleanupScheduler.java
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\model\PdfInfo.java
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\service\PdfStorageService.java
 C:\Java\uni-yaz\pdf-viewer\src\main\java\com\pdfviewer\service\PdfValidationService.java

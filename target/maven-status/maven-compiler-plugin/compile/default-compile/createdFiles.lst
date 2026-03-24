@@ -3,6 +3,7 @@ com\pdfviewer\service\PdfValidationService.class
 com\pdfviewer\model\ApiResponse.class
 com\pdfviewer\controller\PdfController.class
 com\pdfviewer\filter\CorsFilter.class
+com\pdfviewer\scheduler\PdfCleanupScheduler.class
 com\pdfviewer\model\PdfRequest.class
 com\pdfviewer\service\PdfStorageService.class
 com\pdfviewer\controller\GlobalExceptionHandler.class

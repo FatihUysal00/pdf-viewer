@@ -403,3 +403,19 @@ Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.s
 2026-03-24 13:23:09.264 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
 2026-03-24 13:23:09.264 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
 2026-03-24 13:23:09.264 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
+2026-03-24 16:09:54.268 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=11d42bdc-f3a8-4ce8-9f85-77a892455590, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 16:09:54.268 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=be7ee8d2-33a2-4248-ac45-d25ede067ecb, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 16:09:54.284 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=6bea3c95-6426-4a2d-abc8-6996d7be1dbd, fileName=belge.pdf, size=500 bytes
+2026-03-24 16:09:54.286 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=6e904502-126e-4148-90e8-8314b7957883, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 16:09:54.286 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=8d1cc3e3-db62-4c7e-a204-e9785ce57fbe, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 16:09:54.286 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=da679416-0db6-4832-a34b-1bf0cfd99539, fileName=test.pdf, size=200 bytes
+2026-03-24 16:09:54.291 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 16:09:54.291 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=aa97e6aa-2c8b-48ee-8fc5-87aa175dab9e, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 16:09:54.291 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=273d77d3-5d3d-4072-8b6c-0cebd2648ed9, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 16:09:54.291 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=273d77d3-5d3d-4072-8b6c-0cebd2648ed9
+2026-03-24 16:09:54.291 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: 273d77d3-5d3d-4072-8b6c-0cebd2648ed9
+2026-03-24 16:09:54.295 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 16:09:54.295 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 16:09:54.299 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 16:09:54.299 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 16:09:54.301 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
