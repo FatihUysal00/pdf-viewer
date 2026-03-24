@@ -1,0 +1,405 @@
+2026-03-24 11:34:46.287 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=31539ac7-3dac-4078-a9d9-84b1114e7f79, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 11:34:46.292 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=9f833491-1bae-4eaa-a2d1-79aab87d1766, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 11:34:46.293 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=bacc2a64-82f3-415a-b4c5-6b96554d703e, fileName=belge.pdf, size=500 bytes
+2026-03-24 11:34:46.296 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=8280d977-0cde-42d2-b9be-586c3c14d5ac, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 11:34:46.300 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=053804bb-00cd-4376-857a-47105a304a68, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 11:34:46.300 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=1507849f-c088-4f22-92cf-f74ab797b026, fileName=test.pdf, size=200 bytes
+2026-03-24 11:34:46.301 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 11:34:46.302 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=9d26e24d-9462-4cf5-a1d5-69abb08a44b5, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 11:34:46.302 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=7bdf5317-ada6-4610-813b-ae18e244aecc, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 11:34:46.303 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=7bdf5317-ada6-4610-813b-ae18e244aecc
+2026-03-24 11:34:46.303 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: 7bdf5317-ada6-4610-813b-ae18e244aecc
+2026-03-24 11:34:46.310 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 11:34:46.319 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 11:34:46.321 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 11:34:46.321 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 11:34:46.322 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
+2026-03-24 11:38:08.629 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=638f682f-ee9f-4b6c-86d7-c36fc9cee899, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 11:38:08.633 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=159cbc14-0138-4e15-b432-3d0f08908bc4, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 11:38:08.633 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=af1a8459-f6ec-4533-a313-df23ed8e8112, fileName=belge.pdf, size=500 bytes
+2026-03-24 11:38:08.637 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=3135a61c-0291-4a1a-8389-2d8dda871f57, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 11:38:08.639 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=cc854a0f-8e43-4ae2-bf1c-1b1b8e887abf, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 11:38:08.640 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=650e6ac2-7411-4f18-9d14-a364fcb093b0, fileName=test.pdf, size=200 bytes
+2026-03-24 11:38:08.640 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 11:38:08.641 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=d3f8775a-731b-4d68-8144-0e01c1cae99f, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 11:38:08.641 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=7073b6aa-7d9f-460a-8727-44c003e2dcbf, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 11:38:08.641 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=7073b6aa-7d9f-460a-8727-44c003e2dcbf
+2026-03-24 11:38:08.642 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: 7073b6aa-7d9f-460a-8727-44c003e2dcbf
+2026-03-24 11:38:08.647 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 11:38:08.649 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 11:38:08.649 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 11:38:08.650 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 11:38:08.651 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
+2026-03-24 11:54:01.461 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=47347e7f-9815-439e-9d0d-4995511805e6, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 11:54:01.465 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=54f98073-6938-4f97-9cd5-a003d13bd058, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 11:54:01.466 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=f8881ed5-7387-452e-866d-982fc64f3bed, fileName=belge.pdf, size=500 bytes
+2026-03-24 11:54:01.469 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=cf998208-02fd-4efa-bdc1-0cfeab4a52fd, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 11:54:01.472 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=ddeba656-0c7d-4fb7-8f32-7712fd33f884, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 11:54:01.472 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=ce40f6e3-8622-4146-9c56-f98f6bcba382, fileName=test.pdf, size=200 bytes
+2026-03-24 11:54:01.472 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 11:54:01.473 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=c59f6ed2-de7f-47de-a932-bc17af02085e, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 11:54:01.474 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=591e0e99-95c1-49ae-a481-667a214d6114, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 11:54:01.474 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=591e0e99-95c1-49ae-a481-667a214d6114
+2026-03-24 11:54:01.474 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: 591e0e99-95c1-49ae-a481-667a214d6114
+2026-03-24 11:54:01.480 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 11:54:01.482 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 11:54:01.483 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 11:54:01.484 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 11:54:01.484 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
+2026-03-24 11:59:18.122 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=8d6cbf5f-561e-473b-8d9a-ea52a63535e3, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 11:59:18.126 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=c921b38d-9dc2-4227-beaf-70e719bda37a, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 11:59:18.127 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=1154b7cf-369d-4e8b-9f1b-f02879c67082, fileName=belge.pdf, size=500 bytes
+2026-03-24 11:59:18.130 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=d6a182dc-78db-4586-96ef-7f2d9c23591a, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 11:59:18.133 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=49a1fba7-40b2-4af2-be65-c6866e6ce704, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 11:59:18.133 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=7f19f8a8-917d-4a59-bbea-1db733ec5f2b, fileName=test.pdf, size=200 bytes
+2026-03-24 11:59:18.134 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 11:59:18.134 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=45e31fdf-5004-4a0a-8f9c-cd4c4a91025f, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 11:59:18.135 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=064c1838-c493-4a67-ae15-7fbbcb1dee59, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 11:59:18.135 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=064c1838-c493-4a67-ae15-7fbbcb1dee59
+2026-03-24 11:59:18.135 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: 064c1838-c493-4a67-ae15-7fbbcb1dee59
+2026-03-24 11:59:18.141 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 11:59:18.142 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 11:59:18.143 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 11:59:18.144 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 11:59:18.144 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
+2026-03-24 13:08:38.980 [http-bio-8081-exec-10] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.HttpMediaTypeNotSupportedException: Content type '' not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:274)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:442)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:383)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:125)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:67)
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:498)
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1266)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1048)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:909)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:647)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:312)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+2026-03-24 13:09:15.862 [http-bio-8081-exec-3] INFO  c.pdfviewer.controller.PdfController - PDF upload request received: PdfRequest{fileName='rapor.pdf', description='Yıllık faaliyet raporu', dataSize=55190 bytes}
+2026-03-24 13:09:15.873 [http-bio-8081-exec-3] DEBUG c.p.service.PdfValidationService - PDF validation passed: 55190 bytes
+2026-03-24 13:09:15.874 [http-bio-8081-exec-3] INFO  c.p.service.PdfStorageService - PDF stored: key=83a105ea-0ee5-468a-89b8-985bc6d9d602, fileName=rapor.pdf, size=55190 bytes
+2026-03-24 13:09:15.874 [http-bio-8081-exec-3] INFO  c.pdfviewer.controller.PdfController - PDF stored successfully: key=83a105ea-0ee5-468a-89b8-985bc6d9d602, fileName=rapor.pdf
+2026-03-24 13:10:11.492 [http-bio-8081-exec-5] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key=83a105ea-0ee5-468a-89b8-985bc6d9d602
+2026-03-24 13:10:11.494 [http-bio-8081-exec-5] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1087)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:621)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:310)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.http.server.ServletServerHttpResponse.writeHeaders(ServletServerHttpResponse.java:130)
+	at org.springframework.http.server.ServletServerHttpResponse.getBody(ServletServerHttpResponse.java:96)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:70)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:39)
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:293)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	... 35 common frames omitted
+2026-03-24 13:10:39.107 [http-bio-8081-exec-2] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key={83a105ea-0ee5-468a-89b8-985bc6d9d602}
+2026-03-24 13:10:39.107 [http-bio-8081-exec-2] WARN  c.p.service.PdfStorageService - PDF not found for key: {83a105ea-0ee5-468a-89b8-985bc6d9d602}
+2026-03-24 13:10:42.920 [http-bio-8081-exec-2] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key=83a105ea-0ee5-468a-89b8-985bc6d9d602
+2026-03-24 13:10:42.922 [http-bio-8081-exec-2] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1087)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:621)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:312)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.http.server.ServletServerHttpResponse.writeHeaders(ServletServerHttpResponse.java:130)
+	at org.springframework.http.server.ServletServerHttpResponse.getBody(ServletServerHttpResponse.java:96)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:70)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:39)
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:293)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	... 35 common frames omitted
+2026-03-24 13:10:51.953 [http-bio-8081-exec-9] INFO  c.pdfviewer.controller.PdfController - PDF upload request received: PdfRequest{fileName='rapor.pdf', description='Yıllık faaliyet raporu', dataSize=55190 bytes}
+2026-03-24 13:10:51.953 [http-bio-8081-exec-9] DEBUG c.p.service.PdfValidationService - PDF validation passed: 55190 bytes
+2026-03-24 13:10:51.954 [http-bio-8081-exec-9] INFO  c.p.service.PdfStorageService - PDF stored: key=c480f4fb-ee36-48e9-b9a4-1a709fe0cee5, fileName=rapor.pdf, size=55190 bytes
+2026-03-24 13:10:51.954 [http-bio-8081-exec-9] INFO  c.pdfviewer.controller.PdfController - PDF stored successfully: key=c480f4fb-ee36-48e9-b9a4-1a709fe0cee5, fileName=rapor.pdf
+2026-03-24 13:11:02.470 [http-bio-8081-exec-6] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key=c480f4fb-ee36-48e9-b9a4-1a709fe0cee5
+2026-03-24 13:11:02.471 [http-bio-8081-exec-6] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1087)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:621)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:310)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.http.server.ServletServerHttpResponse.writeHeaders(ServletServerHttpResponse.java:130)
+	at org.springframework.http.server.ServletServerHttpResponse.getBody(ServletServerHttpResponse.java:96)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:70)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:39)
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:293)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	... 35 common frames omitted
+2026-03-24 13:11:11.286 [http-bio-8081-exec-9] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key=c480f4fb-ee36-48e9-b9a4-1a709fe0cee5
+2026-03-24 13:11:11.287 [http-bio-8081-exec-9] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1087)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:621)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:312)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.http.server.ServletServerHttpResponse.writeHeaders(ServletServerHttpResponse.java:130)
+	at org.springframework.http.server.ServletServerHttpResponse.getBody(ServletServerHttpResponse.java:96)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:70)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:39)
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:293)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	... 35 common frames omitted
+2026-03-24 13:11:46.999 [http-bio-8081-exec-1] DEBUG c.pdfviewer.controller.PdfController - PDF view request: key=c480f4fb-ee36-48e9-b9a4-1a709fe0cee5
+2026-03-24 13:11:47.001 [http-bio-8081-exec-1] ERROR c.p.c.GlobalExceptionHandler - Unhandled exception: 
+org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1087)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:621)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:728)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:305)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at com.pdfviewer.filter.CorsFilter.doFilter(CorsFilter.java:54)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:243)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:210)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:222)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:123)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:502)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:171)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:100)
+	at org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:953)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:118)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:408)
+	at org.apache.coyote.http11.AbstractHttp11Processor.process(AbstractHttp11Processor.java:1041)
+	at org.apache.coyote.AbstractProtocol$AbstractConnectionHandler.process(AbstractProtocol.java:603)
+	at org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:310)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+Caused by: java.lang.NoSuchMethodError: javax.servlet.http.HttpServletResponse.setContentLengthLong(J)V
+	at org.springframework.http.server.ServletServerHttpResponse.writeHeaders(ServletServerHttpResponse.java:130)
+	at org.springframework.http.server.ServletServerHttpResponse.getBody(ServletServerHttpResponse.java:96)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:70)
+	at org.springframework.http.converter.ByteArrayHttpMessageConverter.writeInternal(ByteArrayHttpMessageConverter.java:39)
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:227)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:293)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:135)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:895)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:808)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1072)
+	... 35 common frames omitted
+2026-03-24 13:23:09.244 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=eab617d6-04f5-4838-8de3-43bd2afaec09, fileName=dosya1.pdf, size=100 bytes
+2026-03-24 13:23:09.249 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=2e05f09a-1a43-47dd-ad7c-1c1396a96abe, fileName=dosya2.pdf, size=200 bytes
+2026-03-24 13:23:09.249 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=000b76ba-98b4-4ac4-b11a-436da3bcdf7e, fileName=belge.pdf, size=500 bytes
+2026-03-24 13:23:09.251 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=f9c38345-1956-40e1-a083-e819e9861c20, fileName=boyut.pdf, size=1536 bytes
+2026-03-24 13:23:09.254 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=9da2fcec-df41-45e5-bf89-3f72308eac51, fileName=info-test.pdf, size=1024 bytes
+2026-03-24 13:23:09.254 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=ea722468-bf86-4522-a4e1-a6337b4464d9, fileName=test.pdf, size=200 bytes
+2026-03-24 13:23:09.254 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: olmayan-key-xyz
+2026-03-24 13:23:09.255 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=4694d75e-3f45-4b2b-b581-5c2bf198ac59, fileName=mevcut.pdf, size=200 bytes
+2026-03-24 13:23:09.255 [main] INFO  c.p.service.PdfStorageService - PDF stored: key=f6788c40-b188-4eee-bee8-c6cd89411ded, fileName=silinecek.pdf, size=200 bytes
+2026-03-24 13:23:09.255 [main] INFO  c.p.service.PdfStorageService - PDF removed: key=f6788c40-b188-4eee-bee8-c6cd89411ded
+2026-03-24 13:23:09.255 [main] WARN  c.p.service.PdfStorageService - PDF not found for key: f6788c40-b188-4eee-bee8-c6cd89411ded
+2026-03-24 13:23:09.262 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data is null
+2026-03-24 13:23:09.263 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (0 bytes)
+2026-03-24 13:23:09.264 [main] DEBUG c.p.service.PdfValidationService - PDF validation passed: 200 bytes
+2026-03-24 13:23:09.264 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: missing PDF magic bytes
+2026-03-24 13:23:09.264 [main] WARN  c.p.service.PdfValidationService - PDF validation failed: data too small (50 bytes)
